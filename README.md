@@ -2,7 +2,7 @@
 
 A modern, animated personal portfolio built with **React 18** — properly structured with Create React App, component-based architecture, and environment-variable-driven EmailJS config.
 
-🌐 **Live Site:** [mkgugan22.github.io/PORTFOLIO](https://mkgugan22.github.io/PORTFOLIO)
+🌐 **Live Site:** (https://portfolio007i.netlify.app/)
 
 ---
 
